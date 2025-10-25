@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82054662336",
+    "project_id": "scholar-chat-73d3e",
+    "storage_bucket": "scholar-chat-73d3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82054662336:android:bdee616e591b3d67bfc525",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC32qm7bcmgsQ8B0YzX0t9WxCgkB4u4iu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
